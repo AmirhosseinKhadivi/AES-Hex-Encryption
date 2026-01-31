@@ -18,7 +18,7 @@ A cross-platform desktop tool for **encrypting and decrypting text** using moder
 ---
 
 ## 🔐 Cryptographic Design (High-level)
-
+```
 Encryption pipeline:
 Plaintext (Unicode text)
 ↓ UTF-8 encoding
@@ -29,5 +29,6 @@ Permuted bytes
 Cipher bytes
 ↓ HEX encoding
 HEX Ciphertext
+```
 Decryption reverses the process and verifies integrity using AES-GCM authentication.
 
